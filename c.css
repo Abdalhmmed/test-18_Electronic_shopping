@@ -1,0 +1,170 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: bisque; */
+    height: 3rem;
+    padding: 0px 1rem;
+}
+
+.a1{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    height: 42rem;
+    justify-content: center;
+    padding: 0px 5rem;
+    border-radius: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(38deg, black, transparent);
+}
+.a2{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    /* background-color: cornflowerblue; */
+    gap: 1rem 3rem;
+    padding: 1rem;
+}
+.a3{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    height: 16rem;
+    width: 18rem;
+    align-items: flex-start;
+    justify-content: center;
+    border-radius: 1rem;
+}
+.a4{
+    display: flex;
+    flex-direction: column;
+    background-color: #a4a52a;
+    padding: 1rem;
+    height: 16rem;
+    width: 41rem;
+    align-items: flex-start;
+    justify-content: center;
+    border-radius: 1rem;
+}
+.a5{
+    display: flex;
+    /* background-color: chartreuse; */
+    height: 8rem;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    padding: 7px 2rem;
+}
+.a6{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 19rem;
+    height: 4rem;
+}
+.a7{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    /* background-color: antiquewhite; */
+}
+.a8{
+    display: flex;
+    background-color: blueviolet;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    border-radius: 1rem;
+    height: 14rem;
+}
+.a9{
+    display: flex;
+    flex-direction: column;
+    height: 13rem;
+    align-items: flex-start;
+    justify-content: center;
+    /* background-color: aquamarine; */
+    width: 25rem;
+}
+.a10{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    /* background-color: darkkhaki; */
+    width: 25rem;
+    height: 13rem;
+    padding: 0px 2rem;
+    gap: 1rem;
+}
+.a11{
+    display: flex;
+    flex-direction: column;
+    background-color: brown;
+    padding: 1rem;
+    height: 16rem;
+    width: 18rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border-radius: 1rem;
+}
+
+.b1{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* background-color: coral; */
+    width: 83rem;
+}
+.b2{
+    height: 7rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 21rem;
+    text-align: end;
+    justify-content: flex-start;
+    gap: 1rem;
+}.b3{
+    text-align: center;
+    background-color: #484848;
+    padding: 1rem;
+    width: 8rem;
+    border-radius: 4rem;
+    font-size: larger;
+    color: white;
+}
+.b4{
+    text-align: center;
+    background-color: #ffffff;
+    padding: 0.5rem;
+    width: 6rem;
+    border-radius: 4rem;
+}
+.b5{
+    width: 21rem;
+    display: flex;
+    flex-wrap: wrap;
+    overflow-wrap: break-word;
+    word-break: break-all;
+    word-wrap: break-word;
+    font-size: 66px;
+    padding: 0px 6px;
+}
+.b6{
+    width: 23rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.b7{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    width: 11rem;
+}
